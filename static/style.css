@@ -1,0 +1,61 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: beige;
+    margin-top: 100px;
+    padding: 0;
+}.container{
+    width: 60%;
+    margin: 40px auto;
+    background: white(77, 80, 116);
+    padding: 25px 20px 40px 0px;
+    border-radius: 8px;
+    outline: 3px solid blue;;
+    box-shadow: 0 2px 6px rgba(150, 165, 215, 0.1);
+}
+.nav a{
+    background:#7774b9 ;
+    color: white(205, 118, 118);
+    padding: 8px 14px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-right: 5px;
+    transition: background 0.3s ease;
+}
+.nav a:hover{
+    background: #575398;
+}
+button{
+    background: #2620d1;
+    color:beige;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+button:hover{
+    background:#575398;
+}
+.flash{
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    box-sizing: border-box;
+}
+.flash.success{
+    background-color: antiquewhite;
+    color: rgb(106, 173, 199);
+    border: 1px solid #c3e6cb;
+}
+.flash.error{
+    background-color: #f8d7da;
+    color:#774508db;
+    border:1px solid #c797a8
+}
+.flash.info{
+    background-color: #d1ecf1;
+    color: #0c5460;
+    border: 1px solid #bee5eb;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>{% block title %}Flask App{% endblock %}</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+    <style>
+        .flash {
+            padding: 10px 15px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+        .flash.success{
+            background-color: #e176b1;
+            color:#7a50b672;
+            border:1px solid #36068a;
+        }
+        .flash.error{
+            background-color: #685ae4;
+            color: #85313a;
+            border: 1px solid aqua;
+        }
+        .flash.info{
+            background-color: #8bd79c;
+            color:#2b8c0a72;
+            border: 1px salmon;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="nav">
+        <a href="/">Home</a>
+        <a href="/login">Login</a>
+        <a href="/upload">Upload</a>
+    </div>
+    <hr>
+    {% with messages = get_flashed_messages(with_categories = true) %}
+    {% if messages %}
+    {% for category, message in messages %}
+    <div class = "flash {{category}}">
+        {{ message }}
+    </div>
+    {% endfor %}
+    {% endif %}
+    {% endwith %}
+    {% block content %}{% endblock %}
+</div>
+</body>
+</html>
